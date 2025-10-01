@@ -1,0 +1,163 @@
+body {
+    /* suas propriedades aqui */
+    background: radial-gradient(circle, rgba(219, 205, 143, 1) 10%, rgba(54, 64, 64, 1) 100%, rgba(248, 248, 250, 1) 33%);
+    color: #1a2a4f;
+    text-align: center;
+
+    font-family: 'Segoe UI', sans-serif;
+    margin: 50px;
+    padding: 0;
+}
+
+.paragrafo-header {
+    font-size: 18px;
+    margin: 20px auto;
+    max-width: 600px;
+    line-height: 1.6;
+    padding: 0 20px;
+}
+
+
+.linha {
+    border: 0;
+    height: 2px;
+    background: #333;
+    margin: 20px auto;
+    width: 40%;
+}
+
+.main-h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #1a2a4f;
+    text-align: center;
+}
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    /* Esta é a propriedade chave! */
+    gap: 20px;
+}
+
+.project-item {
+    display: flex;
+    /* Transforma o item em um container flexível também */
+    flex-direction: column;
+    /* Organiza o conteúdo interno em coluna */
+    justify-content: space-between;
+    /* Distribui o espaço entre o conteúdo */
+    width: 300px;
+    background-color: #f8f8f8;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.project-item img {
+    width: 100%;
+    height: auto;
+}
+
+.project-item h3 {
+    text-align: center;
+}
+
+.project-item p {
+    text-align: center;
+    flex-grow: 1;
+    /* Permite que o parágrafo ocupe o espaço extra */
+}
+
+.project-item button {
+    /* Botão no final */
+    margin-top: 15px;
+    /* Adiciona espaço acima do botão */
+}
+
+.button {
+    background: radial-gradient(circle, rgba(219, 205, 143, 1) 10%, rgba(54, 64, 64, 1) 100%, rgba(248, 248, 250, 1) 33%);
+    color: #1a2a4f;
+    border: none;
+    color: #1a2a4f;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 0.9em;
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: bold;
+    margin: 10px 2px;
+    cursor: pointer;
+    border-radius: 20px;
+    transition-duration: 0.4s;
+    /* Duração da transição */
+}
+
+.skill-summary,
+.career-highlights,
+.education,
+.contact-info {
+    background: radial-gradient(circle, rgba(219, 205, 143, 1) 10%, rgba(54, 64, 64, 1) 100%, rgba(248, 248, 250, 1) 33%);
+    padding: 40px;
+    text-align: center;
+    border-radius: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    margin-top: 35px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.skill-summary h2 {
+    font-size: 2em;
+    color: #1a2a4f;
+    margin-bottom: 20px;
+}
+
+.skills-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.skills-tags span {
+    background: radial-gradient(circle, rgba(219, 205, 143, 1) 10%, rgba(54, 64, 64, 1) 100%, rgba(248, 248, 250, 1) 33%);
+
+    color: #1a2a4f;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+.skills-list,
+.highlights-list,
+.education-list,
+.contact-list {
+    list-style: none;
+    padding: 0;
+    font-size: 1em;
+    color: #333;
+}
+
+.skills-list li,
+.highlights-list li {
+    margin: 10px 0;
+}
+
+
+.footer {
+    background: radial-gradient(circle, rgba(219, 205, 143, 1) 10%, rgba(54, 64, 64, 1) 100%, rgba(248, 248, 250, 1) 33%);
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    font-size: 14px;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+}
